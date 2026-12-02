@@ -10,7 +10,7 @@ Prototipo de calendario autónomo de escritorio basado en **Raspberry Pi Pico (M
 * **Reloj en Tiempo Real:** Módulo RTC DS3231 vía I2C (`0x68`) con pila de respaldo CR2032.
 * **Vista Vidente:** Pantalla OLED SSD1306 vía I2C.
 * **Vista Braille:** 4 motores paso a paso 28BYJ-48 con drivers ULN2003 (Día y Mes) + 4 ruedas manuales (Año) + prefijo numeral (`#`).
-* **Interacción y Energía:** Batería LiPo 3.7V + cargador TP4056 + switch físico de corte + 2 botones diferenciados por textura (liso para navegar/ajustar y rugoso para actualizar).
+* **Interacción y Energía:** Alimentación directa por cable USB (5V) + módulo Bluetooth + 3 pulsadores (Rojo: encendido/configuración, Amarillo: pantalla OLED/hora, Azul: avance-retroceso día/minutos).
 
 ## Integrantes del Equipo
 * **Benjamín Mora:** Diseño y modelado 3D.
